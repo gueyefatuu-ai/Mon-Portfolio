@@ -1,0 +1,52 @@
+body{
+    background-color:white;
+    font-family: arial , sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.row{
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+/*formes*/
+.carre{
+    width: 80px;
+    height: 80px;
+}
+
+.cercle{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    color: rgb(238, 241, 243);
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rectangle{
+    width: 150px;
+    height: 60px;
+}
+
+.large{
+    width: 300px;
+    height: 135px;
+}
+/*couleurs*/
+.red{ background-color: rgb(247, 14, 14);}
+.purple{ background-color: rgb(169, 50, 169);}
+.yellow{ background-color: yellow;}
+.green{ background-color: rgb(25, 239, 25);}
+.black{ background-color: black;}
+.blue{ background-color: blue;}
+.orange{ background-color:orange;}
